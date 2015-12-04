@@ -6,7 +6,7 @@ GDAL is a translator library for raster and vector geospatial data formats that 
 
 ### Install
 #### Bin
-* Debian like : apt-get install gdal-bin python3-gdal
+* Debian like : ```apt-get install gdal-bin python-gdal``` _python3-gdal_  <--- optionnal ?
 * Others : http://trac.osgeo.org/gdal/wiki/DownloadingGdalBinaries
 
 ## gdal2tiles
@@ -20,3 +20,10 @@ Generate raster image tiles for use with leaflet.
 
 [project home](https://github.com/commenthol/gdal2tiles-leaflet)
 
+# StepbyStep integration
+
+Resume based on pedro's build-failed blog post
+* gdal_translate -of JPEG -outsize 16384 16384 source.jpg dest.jpg
+* gdal2tiles.py -p raster -z 0-6 -w none dest.jpg
+* dest folder move to www folder
+* multimap tested over [tombatossals Tiles example](http://tombatossals.github.io/angular-leaflet-directive/#!/examples/tiles)
