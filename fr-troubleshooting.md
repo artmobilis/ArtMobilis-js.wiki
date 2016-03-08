@@ -19,3 +19,7 @@ Essayer de mettre a jour WebView
 
 Si 'android run android' échoue sur un 'timeout error', éditer platforms\android\cordova\node_modules\q\q.js
 Chercher 'var timeoutId', changer le dernier paramètre de l'appel 'setTimeout', 'ms', à 10 000 000.
+
+Après avoir installé Crosswalk, si 'ionic run android' échoue:
+"INSTALL_FAILED_VERSION_DOWNGRADE",
+désinstaller l'app du device avant de 'ionic run android'.
