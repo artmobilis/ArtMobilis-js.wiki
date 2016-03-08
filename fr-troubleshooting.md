@@ -2,12 +2,12 @@ Fichier autorisations: platform/android/AndroidManifest.xml,
 ajouter les permissions dans la balise "manifest"
 
 Autorisation accès caméra, avec getUserMedia:
-<uses-permission android:name="android.permission.CAMERA" />
+```<uses-permission android:name="android.permission.CAMERA" />```
 
 Autorisations géolocalisation:
-<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+```<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-<uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" />
+<uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" />```
 
 Ignorer la blacklist des GPU:
   - Installer Crosswalk Cordova
