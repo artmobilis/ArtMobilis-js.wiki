@@ -4,7 +4,7 @@ ajouter les permissions dans la balise "manifest"
 Autorisation accès caméra, avec getUserMedia:
 <uses-permission android:name="android.permission.CAMERA" />
 
-Autorisations geolocalisation:
+Autorisations géolocalisation:
 <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 <uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS" />
@@ -18,7 +18,6 @@ Ignorer la blacklist des GPU:
 
 Essayer de mettre a jour WebView
 
-Si 'android run android' echoue sur un 'timeout error'
-Editer platforms\android\cordova\node_modules\q\q.js
-Chercher 'var timeoutId', changer le dernier parametre de l'appel 'setTimeout',
+Si 'android run android' échoue sur un 'timeout error', éditer platforms\android\cordova\node_modules\q\q.js
+Chercher 'var timeoutId', changer le dernier paramètre de l'appel 'setTimeout',
 'ms', à 10 000 000.
