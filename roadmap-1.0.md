@@ -29,29 +29,29 @@
 
 ## Menus:
  * design, {FL}
- * intégration {BL, SM}
+ * intégration {BL, SM} **22/4/16**
 
-## AR:
+## AR: **prioritaire 4 22/4/16**
  * améliorer performances en temps de calcul, sur mobile, {CV CA}
  * améliorer la qualité,
  *  => trouver un compromis,
  * améliorer la pose. {CV CA}
 
-## Back office:
+## Back office: **prioritaire 3 1/4/16**
  * standalone application, sur PC, {CA}
  * améliorer l'éditeur de canal: {CA}
   l'améliorer en un éditeur de parcours,
   en générer les JSON,
- * ajouter détection image, {CA}
- * intégrer des outils de debug: affichage des coins, des match, de la pose. {CA CV}
+ * ajouter détection image, {CA} **prioritaire 1 18/3/16**
+ * intégrer des outils de debug: affichage des coins, des match, de la pose. {CA CV} **prioritaire 2 1/4/16**
 
-## Workflow:
- * automatiser la compilation, l'ajout dans l'app, de ArtMobilib, avec Gulp, ou Powershell,
+## Workflow: **prioritaire 0 14/3/16**
+ * automatiser la compilation, l'ajout dans l'app, de ArtMobilib, avec Gulp {SM}, ou Powershell {CA},
  * Github {ALL}
  * Gitter.im {ALL}
 
 ## License:
- * definir: GPL3 ? {FA}
+ * definir: GPL3 ? {FA SM}
  * gestionnaire: Le Hublot
 
 ## Documentation:
