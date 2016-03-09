@@ -45,7 +45,7 @@
 # Lab4, objectifs livrables:
 
 ## 9 mai 2016
-## Alpha  * > Beta
+## Alpha -> Beta
 
 ## Menus:
  * design, {FL}
