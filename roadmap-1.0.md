@@ -41,7 +41,7 @@
  * standalone application, sur PC, {CA}
  * améliorer l'éditeur de canal: {CA}
   l'améliorer en un éditeur de parcours,
-  en générer les JSON,
+  en générer les JSON (dans un dossier "assets") {CA SM},
  * ajouter détection image, {CA} **prioritaire 1 18/3/16**
  * intégrer des outils de debug: affichage des coins, des match, de la pose. {CA CV} **prioritaire 2 1/4/16**
 
