@@ -215,6 +215,22 @@ echo "Restart your session for installation to complete..."
 ```
 **Note** : Penser à faire un snapshot de la vm ;)
 
+## Installer ionic
+[source](http://ionicframework.com/docs/guide/installation.html)
+
+`sudo npm install -g cordova`
+
+`sudo npm install -g ionic`
+
+## Installer les packages android sdk nécéssaires
+Oui c'est encore un truc long...
+
+Ouvrir en tant que root : 
+
+`/opt/android-sdk/tool/android`
+
+cocher les options selon sa version d'android installée sur son device.
+
 ## Tester
 ### Configurer son appareil android
 * Aller dans le menu "à propos" dans la configuration de votre appareil.
