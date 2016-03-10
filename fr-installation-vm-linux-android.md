@@ -122,6 +122,8 @@ echo -e "=========================================="
 ### Android framework
 Le script suivant installe android framework dans le dossier /opt (faire ce qu'il demande à la fin).
 
+**Note** : cette installation peut durer plus d'une heure, donc lancer le bouzin et en profiter pour aller faire des courses, prendre une douche et ranger l'appart... (faire  un footing aussi peut etre pas mal)
+
 ```bash
 #!/bin/bash
  
