@@ -4,7 +4,7 @@ Basée sur une Debian 8 mais ça devrait aussi le faire avec un Ubuntu ou autre.
 
 Utiliser virtualbox ou autre.
 
-**NOTE** : android toolkit prend beaucoup de place donc j'ai alloué 50 gigas de disque.
+**NOTE** : android toolkit prend beaucoup de place donc j'ai alloué 80 gigas de disque (lui seul avec ses libs prend environs 40 gigas).
 
 # Installation de Debian
 * Installer Debian avec le bureau de son choix.
