@@ -7,7 +7,8 @@ ionic browser add crosswalk
 ###Ajouter le plugin Cordova screen-orientation:
 cordova plugin add cordova-plugin-screen-orientation
 
-###Ajouter les autorisations au fichier "platform/android/AndroidManifest.xml", dans la balise "manifest":
+###Ajouter les autorisations
+Ajouter ces lignes au fichier "platform/android/AndroidManifest.xml", dans la balise "manifest":
 `<uses-permission android:name="android.permission.CAMERA" />`
 `<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />`
 `<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />`
