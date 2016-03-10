@@ -12,8 +12,7 @@ Autorisations géolocalisation:
 Ignorer la blacklist des GPU:
   - Installer Crosswalk Cordova
   ionic browser add crosswalk
-  - Créer un fichier 'xwalk-command-line' dans platforms/android/assets,
-  et y insérer la ligne 'xwalk --ignore-gpu-blacklist'
+  - Créer un fichier 'xwalk-command-line' dans platforms/android/assets, et y insérer la ligne 'xwalk --ignore-gpu-blacklist'
 
 Essayer de mettre a jour WebView
 
