@@ -1,3 +1,3 @@
 Welcome to the ArtMobilis-js wiki!
-  * [Roadmap 1.0](roadmap 1.0)
- * [Config Framework](Configuration framework nodejs ionic android)
+* [Roadmap 1.0](roadmap 1.0)
+* [Config Framework](Configuration framework nodejs ionic android)
