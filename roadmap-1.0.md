@@ -28,25 +28,25 @@
 ## Alpha -> Beta
 
 ## Menus:
- * design, {FL}
- * intégration {BL, SM} **22/4/16**
+ * [design](https://github.com/artmobilis/ArtMobilis-js/issues/35), {FL}
+ * [intégration](https://github.com/artmobilis/ArtMobilis-js/issues/36) {BL, SM} [**22/4/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%204)
 
-## AR: **prioritaire 4 22/4/16**
+## AR: [**prioritaire 4 22/4/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%204)
  * améliorer performances en temps de calcul, sur mobile, {CV CA}
  * améliorer la qualité,
  *  => trouver un compromis,
  * améliorer la pose. {CV CA}
 
-## Back office: **prioritaire 3 1/4/16**
+## Back office: [**prioritaire 3 1/4/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%203)
  * standalone application, sur PC, {CA}
  * améliorer l'éditeur de canal: {CA}
   l'améliorer en un éditeur de parcours,
   en générer les JSON (dans un dossier "assets") {CA SM},
- * ajouter détection image, {CA} **prioritaire 1 18/3/16**
- * intégrer des outils de debug: affichage des coins, des match, de la pose. {CA CV} **prioritaire 2 1/4/16**
+ * [ajouter détection image](https://github.com/artmobilis/ArtMobilis-js/issues/40), {CA} [**prioritaire 1 18/3/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A91)
+ * intégrer des outils de debug: affichage des coins, des match, de la pose. {CA CV} [**prioritaire 2 1/4/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%202)
 
-## Workflow: **prioritaire 0 14/3/16**
- * automatiser la compilation, l'ajout dans l'app, de ArtMobilib, avec Gulp {SM}, ou Powershell {CA},
+## Workflow: [**prioritaire 0 14/3/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%200)
+ * [automatiser la compilation, l'ajout dans l'app, de ArtMobilib, avec Gulp {SM}, ou Powershell {CA}](https://github.com/artmobilis/ArtMobilis-js/issues/42),
  * Github {ALL}
  * Gitter.im {ALL}
 
