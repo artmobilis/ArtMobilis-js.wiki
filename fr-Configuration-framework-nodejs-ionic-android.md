@@ -1,0 +1,70 @@
+### Installer nodejs
+
+Voir : https://nodejs.org/en/
+
+### Installer ionic
+
+`npm install -g cordova`
+
+`npm install -g ionic`
+
+### Installer le Android sdk
+
+Voir : http://developer.android.com/sdk/installing/index.html
+
+Apres installation, lancer "sdk manager" en administrateur pour selectionner sa version d'android (4.5 par exemple).
+
+_Under "Extras", Make sure you have "Android Support Repository" and "Google Repository" downloaded._
+
+### Cloner les dépots
+
+`Clone https://github.com/artmobilis/ArtMobilis-js`
+
+`Clone https://github.com/artmobilis/ArtMobilib`
+
+### Installer les dépendances nodejs
+
+Depuis le commit : 2151782
+
+Aller dans le dossier ArtMobilis-js et lancer : 
+
+`node install`
+
+### Ajouter la plateforme Android:
+
+Aller dans le dossier ArtMobilis-js et lancer : 
+
+`ionic platform add android`
+
+### Tester dans un navigateur web
+
+Aller dans le dossier ArtMobilis-js et lancer : 
+
+`ionic serve`
+
+_Meilleure performance sur chrome que sur firefox avec la webcam_
+
+### Compiler:
+
+Aller dans le dossier ArtMobilis-js et lancer : 
+
+`ionic build android`
+
+### Exécuter directement sur le device
+
+`ionic run android`
+
+Android version 4. 5. en fonction de la version android installée sur mobile.
+
+### Debug sur chrome
+
+`chrome://inspect`
+
+### Tags
+
+Utilisation tag Arucco (voir fichier Json marker)
+
+Créer et imprimer un Tag marqueur : http://terpconnect.umd.edu/~jwelsh12/enes100/markergen.html
+
+### Note
+Voir [troubleshoothing](https://github.com/artmobilis/ArtMobilis-js/wiki/fr-troubleshooting) si des soucis persistent.
