@@ -44,6 +44,10 @@ Créer un snapshot virtualbox ;)
 ## Installation des outils nécéssaires
 ### Nodejs
 
+Soit on utilise la procédure standard ici : https://nodejs.org/en/download/package-manager/
+
+Soit on utilise un script qui décompresse seulement nodejs dans /opt : 
+
 Le script suivant installe nodejs dans le dossier /opt (faire ce qu'il demande à la fin).
 
 ```bash
