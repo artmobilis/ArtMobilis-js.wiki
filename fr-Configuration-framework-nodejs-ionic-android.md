@@ -2,12 +2,6 @@
 
 Voir : https://nodejs.org/en/
 
-### Installer ionic
-
-`npm install -g cordova`
-
-`npm install -g ionic`
-
 ### Installer le Android sdk
 
 Voir : http://developer.android.com/sdk/installing/index.html
@@ -15,6 +9,12 @@ Voir : http://developer.android.com/sdk/installing/index.html
 Apres installation, lancer "sdk manager" en administrateur pour selectionner sa version d'android (4.5 par exemple).
 
 _Under "Extras", Make sure you have "Android Support Repository" and "Google Repository" downloaded._
+
+### Installer ionic
+
+`npm install -g cordova`
+
+`npm install -g ionic`
 
 ### Cloner les dépots
 
