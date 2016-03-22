@@ -32,6 +32,8 @@ Aller dans le dossier ArtMobilis-js et lancer :
 
 ### Installer les librairies
 
+Aller dans le dossier ArtMobilis-js et lancer : 
+
 `bower install`
 
 ### Ajouter la plateforme Android:
