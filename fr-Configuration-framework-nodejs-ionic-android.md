@@ -36,6 +36,11 @@ Aller dans le dossier ArtMobilis-js et lancer :
 
 `bower install`
 
+Celui ci devrait demander quelle version de "libgif" et "three.js" installer. Lui dire : 
+
+  - libgif-js#8c044e1
+  - three.js#r73
+
 ### Ajouter la plateforme Android:
 
 Aller dans le dossier ArtMobilis-js et lancer : 
