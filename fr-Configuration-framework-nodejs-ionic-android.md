@@ -20,15 +20,19 @@ _Under "Extras", Make sure you have "Android Support Repository" and "Google Rep
 
 `Clone https://github.com/artmobilis/ArtMobilis-js`
 
-`Clone https://github.com/artmobilis/ArtMobilib`
+`Clone https://github.com/artmobilis/ArtMobilib-js`
+
+`Clone https://github.com/artmobilis/ArtMobilib-js-ngmodules`
 
 ### Installer les dépendances nodejs
-
-Depuis le commit : 2151782
 
 Aller dans le dossier ArtMobilis-js et lancer : 
 
 `node install`
+
+### Installer les librairies
+
+`bower install`
 
 ### Ajouter la plateforme Android:
 
