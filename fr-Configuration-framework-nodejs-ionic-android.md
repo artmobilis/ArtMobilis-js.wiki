@@ -30,7 +30,7 @@ _Under "Extras", Make sure you have "Android Support Repository" and "Google Rep
 
 Aller dans le dossier ArtMobilis-js et lancer : 
 
-`node install`
+`npm install`
 
 ### Installer les librairies
 
