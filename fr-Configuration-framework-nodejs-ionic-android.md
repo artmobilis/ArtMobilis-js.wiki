@@ -16,6 +16,8 @@ _Under "Extras", Make sure you have "Android Support Repository" and "Google Rep
 
 `npm install -g ionic`
 
+`npm install -g bower`
+
 ### Cloner les dépots
 
 `Clone https://github.com/artmobilis/ArtMobilis-js`
