@@ -24,7 +24,7 @@ _Under "Extras", Make sure you have "Android Support Repository" and "Google Rep
 
 `Clone https://github.com/artmobilis/ArtMobilib-js`
 
-`Clone https://github.com/artmobilis/ArtMobilib-js-ngmodules`
+`Clone https://github.com/artmobilis/ArtMobilis-js-ngmodules`
 
 ### Installer les dépendances nodejs
 
