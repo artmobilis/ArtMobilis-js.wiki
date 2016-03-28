@@ -18,6 +18,8 @@ _Under "Extras", Make sure you have "Android Support Repository" and "Google Rep
 
 `npm install -g bower`
 
+`npm install -g gulp`
+
 ### Cloner les dépots
 
 `Clone https://github.com/artmobilis/ArtMobilis-js`
