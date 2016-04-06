@@ -22,10 +22,10 @@
         - [Le fichier "gulpfile.js"](#le-fichier-gulpfilejs)
       - [Description des tâches gulp par projet](#description-des-t%C3%A2ches-gulp-par-projet)
   - [Mise en pratique](#mise-en-pratique)
-    - [Artmobilib-js](#Artmobilib-js)
-    - [ArtMobilis-js-ngmodules](#ArtMobilis-js-ngmodules)
-    - [ArtMobilis-js](#ArtMobilis-js)
-    - [ArtMobilis-js-editor](#ArtMobilis-js-editor)
+    - [Artmobilib-js](#artmobilib-js)
+    - [ArtMobilis-js-ngmodules](#artmobilis-js-ngmodules)
+    - [ArtMobilis-js](#artmobilis-js)
+    - [ArtMobilis-js-editor](#artmobilis-js-editor)
 
 ## Git
 
