@@ -21,6 +21,7 @@
       - [Fonctionnement de gulp](#fonctionnement-de-gulp)
         - [Le fichier "gulpfile.js"](#le-fichier-gulpfilejs)
       - [Description des tâches gulp par projet](#description-des-t%C3%A2ches-gulp-par-projet)
+    - [jshint](#jshint)
   - [Mise en pratique](#mise-en-pratique)
     - [Artmobilib-js](#artmobilib-js)
     - [ArtMobilis-js-ngmodules](#artmobilis-js-ngmodules)
@@ -65,6 +66,7 @@ Les outils externes utilisés sont (à ce jour) :
   - npm
   - bower
   - gulp
+  - jshint
 
 ### Electron
 
@@ -117,6 +119,8 @@ Ionic est seulement utilisé dans l' application "ArtMobilis-js".
 Nous n'allons pas décrire le fonctionnement de Ionic dans ce document.
 
 ### npm
+https://www.npmjs.com/
+
 `npm` est le "gestionnaire de paquets" de nodejs. Celui ci nous permet de facilement installer les modules nécéssaires.
 
 Les modules installés par npm ne sont pas utilisés par l'application finale et servent au développement.
@@ -144,6 +148,8 @@ Cette action installera bien sûr les dépendences dans le dossier "node_modules
 Si on souhaite ajouter une dépendence dans le fichier "package.json", on peut soit le faire à la main, soit utiliser le parametre "--save" à la commande `npm install nom_du_module_nodejs` ou utiliser "--save-dev" pour que le module soit installé en mode "dev". Exemple : `npm install --save-dev nom_du_module_nodejs`.
 
 ### bower
+http://bower.io/
+
 `bower` est un gestionnaire de paquets pour javascript. Bower est un module NodeJs.
 
 Les librairies installées par bower seront visibles et utilisées par l'application finale côté client.
@@ -177,6 +183,8 @@ Dans le dépôt ArtMobilis-js nous lui demandons deux choses :
   - Dans "ignoredDependencies", on lui demande de ne pas installer les librairies listées car elles sont déjà incluses dans Ionic sous forme de "bundle".
 
 ### gulp
+http://gulpjs.com/
+
 `gulp` est un utilitaire de gestion de tâches. Gulp est un module NodeJs.
 
 Gulp permet de définir des "tâches" à effectuer afin d'automatiser certains processus (par exemple, on peut lui demander de copier tel fichier à tel endroit ou bien de vérifier le code javascript ou le minimiser etc...).
@@ -219,7 +227,7 @@ Pour lancer une tâche spécifique, on met le nom de la tache en parametre. (par
   - git-check (Tâche générée par Ionic qui vérifie si git est installé sur la machine)
 
 - ArtMobilis-js-editor
-  - serve (Lance l'application Electron et écoute plusieurs choses.)
+  - serve (Copie les fichiers des autres dépôts puis lance l'application Electron et écoute plusieurs choses.)
     - watch index.js (Si le fichier "index.js" est modifié, l'application est redémarée automatiquement)
     - watch app/**/* (Si un fichier du dossier app est modifié, la partie rendue de l'application est rechargée automatiquement)
     - watch artmobilib-s (Si un fichier du dossier "src" dépôt local ArtMobilib-js est modifié, la tâche "minimify-artmobilib" est exécutée et la partie rendue de l'application est rechargée automatiquement)
@@ -229,6 +237,33 @@ Pour lancer une tâche spécifique, on met le nom de la tache en parametre. (par
   - minify-artmobilib (Concatène et minimifie le contenu du dossier "src" du dépôt local ArtMobilib-js puis le copie dans le dossier "build" du dépôt local ArtMobilib-js puis dans le dossier "/app/lib/ArtMobilib/build" du dépôt local ArtMobilis-js-editor)
   - copy-ngmodules (Copie le contenu du dossier "modules" du dépôt local ArtMobilis-js-ngmodules vers le dossier "/app/lib/ArtMobilis-js-ngmodules/modules" du dépôt local ArtMobilis-js-editor)
   - watch (écoute si il y a une modif dans artmobilib-js ou artmobilis-js-ngmodules et lance les tâches de copie automatiquement si il y a eu modif)
+
+### JsHint
+http://jshint.com/
+
+`jshint` est un outil permettant de détecter les problèmes éventuels dans le code javascript et définir des conventions d'écriture.
+
+Par exemple, il peut vérifier si le code respecte bien l'indentation et si il y a des erreurs de nommage de variable ou oubli de parentheses.
+
+Dans notre cas, jshint est utilisé dans les tâches gulp avant les opérations de copie.
+
+On peut définir des réglages en plaçant un fichier .jshintrc à la racine de notre projet. Les options du fichiers .jshintrc sont décrites sur cette page : http://jshint.com/docs/options/
+
+Exemple de fichier .jshintrc pris dans le dépot de jshint :
+
+```
+{
+  "boss":      true,
+  "node":      true,
+  "eqeqeq":    true,
+  "strict":    true,
+  "newcap":    false,
+  "undef":     true,
+  "unused":    true,
+  "onecase":   true,
+  "lastsemic": true
+}
+```
 
 ## Mise en pratique
 
