@@ -35,6 +35,7 @@
   - [ArtMobilis-js-ngmodules](https://github.com/artmobilis/ArtMobilis-js-ngmodules) contient des modules angularjs communent à l'application finale et l'éditeur.
   - [ArtMobilis-js](https://github.com/artmobilis/ArtMobilis-js) est l'application finale destinée aux appareils mobiles. Cette appli utilise ionic (angularjs+cordova).
   - [ArtMobilis-js-editor](https://github.com/artmobilis/ArtMobilis-js-editor) est un éditeur de "parcours" destiné à être utilisé par l'application finale. Cet éditeur est une application desktop utilisant "electron".
+  - [ArtMobilis-examples](https://github.com/artmobilis/ArtMobilis-examples) contient des fichiers d'exemple générés par l'éditeur.
 
 ### Forker les dépôts
   - Se connecter sur github.com avec son compte perso.
@@ -44,6 +45,7 @@
     - [ArtMobilis-js-ngmodules](https://github.com/artmobilis/ArtMobilis-js-ngmodules),
     - [ArtMobilis-js](https://github.com/artmobilis/ArtMobilis-js),
     - [ArtMobilis-js-editor](https://github.com/artmobilis/ArtMobilis-js-editor)
+    - [ArtMobilis-examples](https://github.com/artmobilis/ArtMobilis-examples)
   - Cloner nos dépôts personnels sur notre ordi en local avec `git clone git@github.com:mon_utilisateur/ArtMobilib-js.git` (sur chaque dépôt)
   - Dans chaque dépôt, ajouter le dépôt original en tant que "remote" avec `remote add original https://github.com/artmobilis/ArtMobilib-js.git` (sur chaque dépôt)
   - Faire un `git fetch original` (sur chaque dépôt)
