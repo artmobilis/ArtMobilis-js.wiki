@@ -22,11 +22,13 @@ _Under "Extras", Make sure you have "Android Support Repository" and "Google Rep
 
 ### Cloner les dépots
 
-`Clone https://github.com/artmobilis/ArtMobilis-js`
+`git clone https://github.com/artmobilis/ArtMobilis-js`
 
-`Clone https://github.com/artmobilis/ArtMobilib-js`
+`git clone https://github.com/artmobilis/ArtMobilib-js`
 
-`Clone https://github.com/artmobilis/ArtMobilis-js-ngmodules`
+`git clone https://github.com/artmobilis/ArtMobilis-js-ngmodules`
+
+`git clone https://github.com/artmobilis/ArtMobilis-examples`
 
 ### Installer les dépendances nodejs
 
