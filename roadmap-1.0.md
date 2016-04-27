@@ -38,16 +38,16 @@
  * améliorer la pose. {CV CA}
 
 ## Back office: [**prioritaire 3 1/4/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%203)
- * standalone application, sur PC, {CA}
- * [améliorer l'éditeur de canal](https://github.com/artmobilis/ArtMobilis-js/issues/38): {CA}
-  l'améliorer en un éditeur de parcours,
-  en générer les JSON (dans un dossier "assets") {CA SM},
+ * ~~standalone application, sur PC~~, {CA}
+ * [~~améliorer l'éditeur de canal~~](https://github.com/artmobilis/ArtMobilis-js/issues/38): {CA}
+  ~~l'améliorer en un éditeur de parcours,
+  en générer les JSON (dans un dossier "assets")~~ {CA SM},
  * [ajouter détection image](https://github.com/artmobilis/ArtMobilis-js/issues/40), {CA} [**prioritaire 1 18/3/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A91)
  * [intégrer des outils de debug](https://github.com/artmobilis/ArtMobilis-js/issues/41): affichage des coins, des match, de la pose. {CA CV} [**prioritaire 2 1/4/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%202)
 
 ## Workflow: [**prioritaire 0 14/3/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%200)
- * [automatiser la compilation, l'ajout dans l'app, de ArtMobilib, avec Gulp {SM}, ou Powershell {CA}](https://github.com/artmobilis/ArtMobilis-js/issues/42),
- * Github {ALL}
+ * [~~automatiser la compilation, l'ajout dans l'app, de ArtMobilib, avec Gulp~~ {SM}, ~~ou Powershell~~ {CA}](https://github.com/artmobilis/ArtMobilis-js/issues/42),
+ * ~~Github~~ {ALL}
  * ~~Gitter.im~~ {ALL}
 
 ## License:
