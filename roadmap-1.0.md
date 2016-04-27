@@ -42,7 +42,7 @@
  * [~~améliorer l'éditeur de canal~~](https://github.com/artmobilis/ArtMobilis-js/issues/38): {CA}
   ~~l'améliorer en un éditeur de parcours,
   en générer les JSON (dans un dossier "assets")~~ {CA SM},
- * [ajouter détection image](https://github.com/artmobilis/ArtMobilis-js/issues/40), {CA} [**prioritaire 1 18/3/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A91)
+ * [~~ajouter détection image~~](https://github.com/artmobilis/ArtMobilis-js/issues/40), {CA} [**prioritaire 1 18/3/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A91)
  * [intégrer des outils de debug](https://github.com/artmobilis/ArtMobilis-js/issues/41): affichage des coins, des match, de la pose. {CA CV} [**prioritaire 2 1/4/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%202)
 
 ## Workflow: [**prioritaire 0 14/3/16**](https://github.com/artmobilis/ArtMobilis-js/milestones/Priorit%C3%A9%200)
@@ -72,7 +72,7 @@
  * [debugging avec Visual Studio](https://github.com/artmobilis/ArtMobilis-js/issues/46), {BL}
  * ~~[linux création de la VM debug](https://github.com/artmobilis/ArtMobilis-js/issues/47)~~, {SM}
  * [iOS](https://github.com/artmobilis/ArtMobilis-js/issues/48) {BL}
- * [séparer app et contenus spécifiques à un évènement](https://github.com/artmobilis/ArtMobilis-js/issues/49) {BL SM}
+ * [~~séparer app et contenus spécifiques à un évènement~~](https://github.com/artmobilis/ArtMobilis-js/issues/49) {BL SM}
 
 ## Back office:
  * outil de test d'ArtMobilib: apprentissage à la volée.
