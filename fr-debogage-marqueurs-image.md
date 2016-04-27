@@ -13,3 +13,6 @@ var _debugMatches=true; dans JourneySceneSvc.js dans la librairie [ArtMobilis-js
  * En bas à droite: les temps de calcul
 5. Voici une autre capture d'écran avec marqueur d'image plus loin pour voir l'effet des niveaux
 ![](https://github.com/artmobilis/ArtMobilis/blob/master/images/ExempleFar.jpg)
+
+# Notes
+[Editeur de marqueurs aruco](http://terpconnect.umd.edu/~jwelsh12/enes100/markergen.html)
