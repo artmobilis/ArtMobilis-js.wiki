@@ -12,9 +12,9 @@ _Under "Extras", Make sure you have "Android Support Repository" and "Google Rep
 
 ### Installer ionic
 
-`npm install -g cordova`
+`npm install -g cordova@6.2.0`
 
-`npm install -g ionic`
+`npm install -g ionic@1.4.3`
 
 `npm install -g bower`
 
