@@ -222,9 +222,9 @@ echo "Restart your session for installation to complete..."
 ## Installer ionic
 [source](http://ionicframework.com/docs/guide/installation.html)
 
-`sudo npm install -g cordova`
+`sudo npm install -g cordova@6.2.0`
 
-`sudo npm install -g ionic`
+`sudo npm install -g ionic@1.4.3`
 
 ## Installer les packages android sdk nécéssaires
 Oui c'est encore un truc long...
